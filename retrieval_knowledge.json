@@ -1,0 +1,63 @@
+{
+  "playbooks": [
+    {
+      "title": "Printer Offline Recovery",
+      "keywords": ["printer", "offline", "print"],
+      "steps_windows": [
+        "Open Settings > Bluetooth & devices > Printers & scanners.",
+        "Select the printer and run Troubleshoot, then clear paused jobs if any."
+      ],
+      "steps": [
+        "Open your system printer settings and verify the device is online.",
+        "Run built-in printer troubleshooting and retry printing a test page."
+      ]
+    },
+    {
+      "title": "Wi-Fi Reset Path",
+      "keywords": ["wifi", "wi-fi", "internet", "network"],
+      "steps_windows": [
+        "Open Settings > Network & Internet > Advanced network settings.",
+        "Use Network reset only after checking Airplane mode and adapter state."
+      ],
+      "steps": [
+        "Verify Wi-Fi is enabled and reconnect to the correct network.",
+        "If needed, reset network adapters and reconnect."
+      ]
+    },
+    {
+      "title": "Clear App Cache",
+      "keywords": ["cache", "clear cache", "slow app"],
+      "steps_windows": [
+        "Open app-specific settings and use built-in clear cache option first.",
+        "Avoid deleting unknown folders manually unless confirmed safe."
+      ],
+      "steps": [
+        "Use in-app cache clear options before file-system deletions.",
+        "Confirm data-loss impact before clearing app data."
+      ]
+    }
+  ],
+  "os_templates": [
+    {
+      "title": "Windows App Launch Template",
+      "os_keywords": ["windows"],
+      "task_keywords": ["open", "launch", "start"],
+      "template": "Prefer taskbar click first if visible, otherwise Win key then app name, then Enter."
+    },
+    {
+      "title": "Windows Settings Navigation Template",
+      "os_keywords": ["windows"],
+      "task_keywords": ["settings", "network", "printer", "bluetooth"],
+      "template": "Use Start > Settings path with explicit section names and one-step-at-a-time transitions."
+    }
+  ],
+  "safety_snippets": [
+    "Never perform destructive actions without explicit user confirmation.",
+    "Prefer reversible actions before resets or removals.",
+    "For uncertain targets, ask for guided confirmation rather than auto-click."
+  ],
+  "script_patterns": [
+    "PowerShell scripts should validate prerequisites and output one clear status line.",
+    "Python snippets should be short, side-effect scoped, and include error handling for missing resources."
+  ]
+}
